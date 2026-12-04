@@ -18,7 +18,7 @@ def main():
     if 13<age<=18 :
         print(f"Nice {name}! At age {age} years old, having {purpose} as your purpose is awesome! ")
     elif 18<age<26 :
-        print(f"Hey {name}! You are {age} - do your best for '{purpose}'!")
+        print(f"Hey {name}! You are {age} - Do your best for '{purpose}'!")
     else :
         print(f"keep going on {name}! At age {age}, its always the right time for '{purpose}'! ")
 
